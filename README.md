@@ -59,7 +59,3 @@ Dự án dùng AI coding tool (Claude Code) xuyên suốt. Vai trò của mình:
 ## Công nghệ
 
 Phaser 4 · Vite · Colyseus 0.18 · Node.js 22 · PostgreSQL (Neon) · Web Audio API · node:test · Render
-
----
-
-*Source code để Private. Mình sẵn sàng cho xem code và giải thích chi tiết khi phỏng vấn.*
